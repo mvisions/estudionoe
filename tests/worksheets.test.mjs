@@ -156,10 +156,14 @@ test("Las nuevas páginas siguen la estructura de sus asignaturas y se publican"
   assert.match(myths, /src="\.\/mitos-griegos\.mjs\?v=20261111"/);
 
   const index = read("../aula/conocimiento-medio/index.html");
-  assert.match(index, /4 páginas/);
+  assert.match(index, /5 páginas/);
   assert.match(index, /href="\.\.\/mitos-griegos\.html">Los mitos griegos<\/a>/);
+  assert.match(index, /href="\.\.\/reyes-espana\.html">Los reyes de España<\/a>/);
+  assert.match(read("../aula/reyes-espana.html"), /href="\.\/reyes-espana-test\.html">Empezar el test/);
+  assert.match(read("../aula/reyes-espana-test.html"), /id="kings-questions" class="science-questions"/);
   const home = read("../aula/index.html");
   assert.match(home, /href="\.\/frances-numeros\.html">Empezar Francés/);
+  assert.match(home, /href="\.\/reyes-espana\.html">Empezar los reyes de España/);
 
   assert.match(read("../.github/workflows/deploy-pages.yml"), /cp -R aula site\//);
 });
