@@ -1,0 +1,18 @@
+export const spanishKingQuestions = [
+  { id: "carlos-i", type: "choice", question: "¿En qué año comenzó a reinar Carlos I?", options: ["1516", "1556", "1492"], answer: 0, explanation: "Carlos I comenzó a reinar en 1516. En 1556 fue el año en que abdicó a favor de Felipe II." },
+  { id: "felipe-ii", type: "choice", question: "¿En qué año comenzó a reinar Felipe II?", options: ["1556", "1598", "1516"], answer: 0, explanation: "Felipe II comenzó a reinar en 1556, tras la abdicación de Carlos I." },
+  { id: "felipe-iii", type: "choice", question: "¿En qué año comenzó a reinar Felipe III?", options: ["1598", "1621", "1556"], answer: 0, explanation: "Felipe III sucedió a Felipe II en 1598." },
+  { id: "felipe-iv", type: "choice", question: "¿En qué año comenzó a reinar Felipe IV?", options: ["1621", "1665", "1598"], answer: 0, explanation: "Felipe IV comenzó su reinado en 1621." },
+  { id: "carlos-ii", type: "choice", question: "¿En qué año comenzó a reinar Carlos II?", options: ["1665", "1700", "1621"], answer: 0, explanation: "Carlos II comenzó a reinar en 1665 y murió en 1700 sin descendencia." },
+  { id: "felipe-v", type: "choice", question: "¿En qué año comenzó a reinar Felipe V?", options: ["1700", "1746", "1665"], answer: 0, explanation: "Felipe V llegó al trono en 1700. Fue el primer Borbón de España." },
+  { id: "fernando-vi", type: "choice", question: "¿En qué año comenzó a reinar Fernando VI?", options: ["1746", "1759", "1700"], answer: 0, explanation: "Fernando VI comenzó su reinado en 1746." },
+  { id: "carlos-iii", type: "choice", question: "¿En qué año comenzó a reinar Carlos III?", options: ["1759", "1788", "1746"], answer: 0, explanation: "Carlos III empezó a reinar en 1759." },
+  { id: "carlos-iv", type: "choice", question: "¿En qué año comenzó a reinar Carlos IV?", options: ["1788", "1808", "1759"], answer: 0, explanation: "Carlos IV sucedió a Carlos III en 1788." },
+  { id: "fernando-vii", type: "choice", question: "¿En qué año comenzó a reinar Fernando VII?", options: ["1808", "1814", "1788"], answer: 0, explanation: "Fernando VII comenzó su reinado en 1808. Su gobierno fue interrumpido por la ocupación napoleónica." },
+  { id: "jose-i", type: "choice", question: "¿En qué año comenzó a reinar José I?", options: ["1808", "1871", "1800"], answer: 0, explanation: "José I fue proclamado rey de España en 1808 durante la Guerra de la Independencia." },
+  { id: "amadeo-i", type: "choice", question: "¿En qué año comenzó a reinar Amadeo I?", options: ["1871", "1874", "1886"], answer: 0, explanation: "Amadeo I fue elegido rey en 1871 por las Cortes." },
+  { id: "alfonso-xii", type: "choice", question: "¿En qué año comenzó a reinar Alfonso XII?", options: ["1874", "1886", "1871"], answer: 0, explanation: "Alfonso XII inició la Restauración al proclamarse su regreso en 1874." },
+  { id: "alfonso-xiii", type: "choice", question: "¿En qué año nació Alfonso XIII como rey?", options: ["1886", "1874", "1898"], answer: 0, explanation: "Alfonso XIII nació en 1886 y fue rey desde su nacimiento; gobernó su madre como regente." },
+  { id: "juan-carlos-i", type: "choice", question: "¿En qué año comenzó a reinar Juan Carlos I?", options: ["1975", "2014", "1939"], answer: 0, explanation: "Juan Carlos I comenzó a reinar en 1975 tras la muerte de Francisco Franco." },
+  { id: "felipe-vi", type: "choice", question: "¿En qué año comenzó a reinar Felipe VI?", options: ["2014", "1975", "2004"], answer: 0, explanation: "Felipe VI fue proclamado rey el 19 de junio de 2014." },
+];

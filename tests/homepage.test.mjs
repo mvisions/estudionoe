@@ -2,17 +2,22 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-test("La portada comunica la actualización de Francés en el aviso superior", () => {
+test("La portada comunica las actividades nuevas de Conocimiento del Medio y Francés", () => {
   const html = readFileSync(new URL("../aula/index.html", import.meta.url), "utf8");
+  const kingsAnnouncement = html.match(/<section class="exam-alert exam-alert-compact exam-alert-science"[\s\S]*?<\/section>/)?.[0];
   const announcement = html.match(/<section class="exam-alert exam-alert-compact exam-alert-french"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(kingsAnnouncement);
   assert.ok(announcement);
   assert.match(announcement, /aria-labelledby="french-alert-title"/);
+  assert.match(kingsAnnouncement, /aria-labelledby="kings-alert-title"/);
   assert.match(html, /class="exam-announcements"/);
-  assert.equal((html.match(/class="exam-alert exam-alert-compact/g) ?? []).length, 1);
+  assert.equal((html.match(/class="exam-alert exam-alert-compact/g) ?? []).length, 2);
+  assert.match(kingsAnnouncement, /CONO\. MEDIO · REYES DE ESPAÑA · <time datetime="2026-12-01">1 DE DICIEMBRE<\/time>/);
+  assert.match(kingsAnnouncement, /href="\.\/reyes-espana\.html">Empezar los reyes de España/);
   assert.match(announcement, /FRANCÉS · ACTUALIZADO · <time datetime="2026-11-24">24 DE NOVIEMBRE<\/time>/);
   assert.match(announcement, /Números del 1 al 10/);
   assert.match(announcement, /href="\.\/frances-numeros\.html">Empezar Francés/);
-  assert.doesNotMatch(html, /exam-alert-science|exam-alert-math|exam-alert-language|exam-alert-english/);
+  assert.doesNotMatch(html, /exam-alert-math|exam-alert-language|exam-alert-english/);
 });
 
 test("La portada conserva el índice de Francés como acceso de la asignatura", () => {
